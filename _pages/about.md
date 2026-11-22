@@ -24,3 +24,4 @@ Selected Working Papers
 - **Kang, Y.**, Liu, W. Is lookahead enough? Decision-bound learning for online capacity provisioning in integrated parking and charging operations.
 - **Kang, Y.**, Liu, W. A multi-service electric vehicle platform interacting with parking-charging and vehicle-to-grid operators.
 - **Kang, Y.**, Liu, W. Decision-bound learning for forecast-based sequential optimization: Performance guarantees and applications.
+- **Kang, Y.**, Liu, W. Branch-and-price-and-Benders-cut for energy portfolio optimization in multi-service electric mobility platforms.
