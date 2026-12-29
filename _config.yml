@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default"
-title                    : "Yuexin Kang's Homepage"
+title                    : "Yuexin Kang"
 title_separator          : "-"
 name                     : &name "Yuexin Kang"
-description              : &description "personal description"
+description              : &description "PhD student in Transportation at The Hong Kong Polytechnic University"
 url                      : "https://yuexin-kang.github.io" # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "Yuexin-Kang/yuexin-kang.github.io"
@@ -25,7 +25,7 @@ author:
   avatar           : "kyx.png"
   name             : "Yuexin Kang"
   pronouns         : # example: "she/her"  
-  bio              : "PhD student in Transportation, The Hong Kong Polytechnic University"
+  bio              : "PhD Student, PolyU"
   location         : "Hong Kong"
   # employer         : "Red Brick University"
   # uri              : https://yuexinkang2025.github.io
@@ -59,7 +59,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : "yuexin-kang-9a31aa2a5"
+  linkedin         : # URL
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
@@ -118,7 +118,7 @@ staticman:
       options:
         format           : "iso8601" # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
 atom_feed:
-  hide                   : false     # change to true to hide the RSS feed in the footer
+  hide                   : true     # change to true to hide the RSS feed in the footer
   path                   : # blank (default) uses feed.xml
 
 
@@ -158,6 +158,39 @@ include:
   - _pages
   - files
 exclude:
+  # Skip the unused AcademicPages examples in this single-page site.
+  - _pages/archive-layout-with-content.md
+  - _pages/category-archive.html
+  - _pages/collection-archive.html
+  - _pages/cv-json.md
+  - _pages/cv.md
+  - _pages/markdown.md
+  - _pages/non-menu-page.md
+  - _pages/page-archive.html
+  - _pages/portfolio.html
+  - _pages/sitemap.md
+  - _pages/tag-archive.html
+  - _pages/talkmap.html
+  - _pages/talks.html
+  - _pages/terms.md
+  - _pages/year-archive.html
+  - _posts
+  - _publications
+  - _teaching
+  - _portfolio
+  - _talks
+  - markdown_generator
+  - talkmap
+  - scripts
+  - CONTRIBUTING.md
+  - docker-compose.yaml
+  - files/bibtex1.bib
+  - files/paper1.pdf
+  - files/paper2.pdf
+  - files/paper3.pdf
+  - files/slides1.pdf
+  - files/slides2.pdf
+  - files/slides3.pdf
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
@@ -247,6 +280,27 @@ defaults:
     values:
       layout: single
       author_profile: true
+  # Send the four former pages to their respective sections on the homepage.
+  - scope:
+      path: "_pages/publications.html"
+    values:
+      redirect_to: "/#publications"
+      sitemap: false
+  - scope:
+      path: "_pages/Experience.html"
+    values:
+      redirect_to: "/#education"
+      sitemap: false
+  - scope:
+      path: "_pages/Awards.html"
+    values:
+      redirect_to: "/#awards"
+      sitemap: false
+  - scope:
+      path: "_pages/teaching.html"
+    values:
+      redirect_to: "/#teaching"
+      sitemap: false
   # _teaching
   - scope:
       path: ""
