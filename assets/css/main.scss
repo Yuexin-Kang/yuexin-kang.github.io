@@ -44,7 +44,7 @@
 
 /* One-page academic profile */
 .page__content {
-  --profile-link: #246985;
+  --profile-link: #C67883;
   --profile-secondary: #545e68;
   font-size: 1rem;
   line-height: 1.5;
@@ -55,8 +55,8 @@
     padding: 0 0 0.28em;
     font-size: 1.24em;
   }
-  a, a:visited { color: var(--profile-link); text-decoration: none; }
-  a:hover, a:focus-visible { text-decoration: underline; text-underline-offset: 0.14em; }
+  a, a:visited { color: var(--profile-link); text-decoration: underline; text-underline-offset: 0.14em; }
+  a:hover, a:focus-visible { text-decoration-thickness: 2px; }
   .dated-list, .paper-list { padding: 0; margin: 0; list-style: none; }
   .dated-list li {
     display: grid;
@@ -70,12 +70,12 @@
     font-size: 0.91em;
     margin-bottom: 1.2em;
   }
-  .paper-list a { display: block; text-wrap: pretty; font-size: 1.1em; font-weight: 500; }
-  .paper-list a + br { display: none; }
+  .paper-list strong { display: block; color: var(--global-text-color); text-wrap: pretty; font-size: 1.1em; font-weight: 500; }
+  .paper-list strong + br { display: none; }
   .mobile-profiles { font-size: 0.92em; }
 }
 html[data-theme="dark"] .page__content {
-  --profile-link: #98dcee;
+  --profile-link: #D8A7B1;
   --profile-secondary: #e1e7eb;
 }
 .page__title { font-size: 1.32rem; line-height: 1.25; }
@@ -113,15 +113,19 @@ html[data-theme="dark"] .page__content {
   .author__urls-wrapper .btn { color: var(--global-text-color) !important; }
 }
 .js body { padding-bottom: 1.2rem; }
-/* The site name and theme switch remain visible without a navigation menu. */
+/* Three in-page navigation links, on a second row on small screens. */
 #site-nav > button,
 .page__footer footer > a[href="/sitemap/"] { display: none; }
-#site-nav .visible-links {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-#site-nav .masthead__menu-item--lg { padding-right: 0; }
-@media (prefers-reduced-motion: no-preference) {
-  html { scroll-behavior: smooth; }
+
+#site-nav { display: flex; align-items: center; flex-wrap: wrap; }
+#site-nav .visible-links { display: contents; }
+#site-nav .masthead__menu-item--lg { padding-right: 0; margin-right: auto; }
+
+@media (max-width: 740px) {
+  .masthead__inner-wrap { padding-block: 0.2rem; }
+  #site-nav { justify-content: space-between; }
+  #site-nav .visible-links a { margin: 0; padding: 0.08rem 0; }
+  #site-nav .masthead__menu-item--lg { order: -2; width: calc(100% - 25px); }
+  #site-nav #theme-toggle { order: -1; }
+  #site-nav li:not(.persist) { font-size: 0.9rem; }
 }
