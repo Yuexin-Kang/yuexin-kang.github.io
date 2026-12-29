@@ -23,14 +23,11 @@ I am a PhD student in Transportation at [The Hong Kong Polytechnic University](h
 
 <h2 id="publications">Selected Publications</h2>
 
-- [Deep reinforcement learning for order-tote-robot coordination in multi-tote storage and retrieval systems with sequential picking stations](https://doi.org/10.1016/j.ejor.2026.06.005)<br>Y. Kang, J. Shao, M. Li, P. Yang, and R. Chen<br>*European Journal of Operational Research*, 337(2), 651–668 (2027)
-- [Clustering with two-stage stochastic programming: An application to usage behavior pattern mining in parking subscription services](https://doi.org/10.1016/j.trc.2026.105978)<br>Y. Kang, K. Ji, X. Liu, L. Miao, and W. Liu<br>*Transportation Research Part C: Emerging Technologies*, 193, 105978 (2026)
-- [Enhancing e-commerce warehouse order fulfillment through predictive order reservation using machine learning](https://doi.org/10.1109/TASE.2024.3428541)<br>Y. Kang, Z. Qu, and P. Yang<br>*IEEE Transactions on Automation Science and Engineering*, 22, 5700–5713 (2025)
-- [Warehouses with heterogeneous robots collaboration: Operational policies and performance analysis](https://doi.org/10.1080/00207543.2025.2513576)<br>Y. Kang, R. Wang, Z. Qin, P. Yang, and Y. Yan<br>*International Journal of Production Research*, 63(23), 8698–8726 (2025)
+- **Deep reinforcement learning for order-tote-robot coordination in multi-tote storage and retrieval systems with sequential picking stations**<br>Y. Kang, J. Shao, M. Li, P. Yang, and R. Chen<br>*European Journal of Operational Research*, 337(2), 651–668 (2027)&nbsp;([Download](https://doi.org/10.1016/j.ejor.2026.06.005))
+- **Clustering with two-stage stochastic programming: An application to usage behavior pattern mining in parking subscription services**<br>Y. Kang, K. Ji, X. Liu, L. Miao, and W. Liu<br>*Transportation Research Part C: Emerging Technologies*, 193, 105978 (2026)&nbsp;([Download](https://doi.org/10.1016/j.trc.2026.105978))
+- **Enhancing e-commerce warehouse order fulfillment through predictive order reservation using machine learning**<br>Y. Kang, Z. Qu, and P. Yang<br>*IEEE Transactions on Automation Science and Engineering*, 22, 5700–5713 (2025)&nbsp;([Download](https://doi.org/10.1109/TASE.2024.3428541))
+- **Warehouses with heterogeneous robots collaboration: Operational policies and performance analysis**<br>Y. Kang, R. Wang, Z. Qin, P. Yang, and Y. Yan<br>*International Journal of Production Research*, 63(23), 8698–8726 (2025)&nbsp;([Download](https://doi.org/10.1080/00207543.2025.2513576))
 {: .paper-list}
-
-[Google Scholar]({{ site.author.googlescholar }}) · [ORCID]({{ site.author.orcid }}) · [ResearchGate]({{ site.author.researchgate }})
-{: .mobile-profiles}
 
 <h2 id="awards">Selected Awards</h2>
 
