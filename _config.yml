@@ -9,7 +9,7 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default"
-title                    : "Yuexin Kang"
+title                    : "Yuexin Kang's Homepage"
 title_separator          : "-"
 name                     : &name "Yuexin Kang"
 description              : &description "PhD student in Transportation at The Hong Kong Polytechnic University"
