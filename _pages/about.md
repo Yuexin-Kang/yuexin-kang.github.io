@@ -17,7 +17,8 @@ I am a PhD student in Transportation at [The Hong Kong Polytechnic University](h
 
 <h2 id="education">Education</h2>
 
-- <span>Master’s degree, [Tsinghua University](https://www.tsinghua.edu.cn/)</span> <span class="years">2022–2025</span>
+- <span>PhD student, <a href="https://www.polyu.edu.hk/en/" style="white-space: normal">The Hong Kong Polytechnic University</a> <span style="display: inline-block">(Supervisor: [Prof. Wei Liu](https://weiliu2016.github.io/))</span></span> <span class="years">2025–Present</span>
+- <span>Master’s degree, [Tsinghua University](https://www.tsinghua.edu.cn/) <span style="display: inline-block">(Supervisor: [Prof. Peng Yang](https://www.sigs.tsinghua.edu.cn/yp/main.htm))</span></span> <span class="years">2022–2025</span>
 - <span>Bachelor’s degree, [Wuhan University](https://www.whu.edu.cn/)</span> <span class="years">2018–2022</span>
 {: .dated-list}
 
