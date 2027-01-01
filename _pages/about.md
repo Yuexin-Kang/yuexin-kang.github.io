@@ -32,6 +32,6 @@ I am a PhD student in Transportation at [The Hong Kong Polytechnic University](h
 
 <h2 id="teaching">Teaching</h2>
 
-- <span>Teaching Assistant, AAE5101 Next Generation Air Traffic Control and Air Traffic Flow Management, The Hong Kong Polytechnic University</span> <time>2026</time>
-- <span>Teaching Assistant, Applied Statistics, Tsinghua University</span> <time>2023</time>
+- <span>Teaching Assistant for a master’s-level course on traffic flow management at The Hong Kong Polytechnic University</span> <time>2026</time>
+- <span>Teaching Assistant for a master’s-level course on applied statistics at Tsinghua University</span> <time>2023</time>
 {: .dated-list}
